@@ -4,7 +4,7 @@
 
 ## Current Status
 
-**Phase 2 — Backend: Spring Boot Foundation — IN PROGRESS**
+**Phase 3 — Backend REST APIs — IN PROGRESS**
 
 ---
 
@@ -43,20 +43,33 @@
 - [x] 2.1 — Init Spring Boot (Gradle, Java 21)
 - [x] 2.2 — application.yml (dev + prod profiles)
 - [x] 2.3 — JPA entities
-- [ ] 2.4 — JPA repositories
-- [ ] 2.5 — JWT filter chain
-- [ ] 2.6 — RBAC with @PreAuthorize
-- [ ] 2.7 — Global exception handler
-- [ ] 2.8 — Structured logging (Logback + MDC)
-- [ ] 2.9 — Swagger/OpenAPI 3
-- [ ] 2.10 — Health check endpoint
-- [ ] 2.11 — Unit tests for auth
+- [x] 2.4 — JPA repositories
+- [x] 2.5 — JWT filter chain
+- [x] 2.6 — RBAC with @PreAuthorize
+- [x] 2.7 — Global exception handler
+- [x] 2.8 — Structured logging (Logback + MDC)
+- [x] 2.9 — Swagger/OpenAPI 3
+- [x] 2.10 — Health check endpoint
+- [x] 2.11 — Unit tests for auth
+
+---
+
+## 🔄 In Progress
+
+### Phase 3 — Backend REST APIs
+- [ ] 3.1 — Auth API (login/refresh/logout)
+- [ ] 3.2 — Users API
+- [ ] 3.3 — Facebook Groups API
+- [ ] 3.4 — Leads API (with filters)
+- [ ] 3.5 — Notifications API
+- [ ] 3.6 — WebSocket for real-time push
+- [ ] 3.7 — Integration tests
+- [ ] 3.8 — API collection export
 
 ---
 
 ## ⏳ Up Next
 
-- Phase 3 — Backend REST APIs
 - Phase 4 — FastAPI AI Service
 - Phase 5 — Playwright Monitor
 - Phase 6 — Notifications
@@ -91,7 +104,13 @@
 - Designed 6 Flyway SQL migrations for Users, Roles, FB Groups, Leads, Notifications, Audit logs.
 - Seeded admin user.
 
-**Phase 2 In Progress:**
+**Phase 2 Completed:**
 - Scaffolded Spring Boot 4.1 project using Java 25.
 - Configured application.yml (dev/prod).
 - Mapped all 7 JPA entities (User, Role, RawPost, Lead, FacebookGroup, Notification, AuditLog, MonitoringSession) completely with enums.
+- Created all 9 Spring Data JPA repositories.
+- Implemented Spring Security with JWT token generation and validation filters.
+- Setup global exception handling and Swagger/OpenAPI configuration.
+
+**Phase 3 In Progress:**
+- Setting up Auth API and subsequent entity APIs.
