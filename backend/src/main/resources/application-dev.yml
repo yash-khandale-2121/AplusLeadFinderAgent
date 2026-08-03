@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/aplus_lead_hunter
+    username: aplus_user
+    password: devpassword123
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 20000
+  jpa:
+    show-sql: true
+  flyway:
+    url: jdbc:postgresql://localhost:5432/aplus_lead_hunter
+    user: aplus_user
+    password: devpassword123
+
+logging:
+  level:
+    com.aplus.leadhunter: DEBUG
+    org.springframework.security: DEBUG
+    org.hibernate.SQL: DEBUG

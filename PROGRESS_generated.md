@@ -4,7 +4,7 @@
 
 ## Current Status
 
-**Phase 1 — Database Schema (Flyway Migrations) — IN PROGRESS**
+**Phase 2 — Backend: Spring Boot Foundation — IN PROGRESS**
 
 ---
 
@@ -28,18 +28,34 @@
 ## 🔄 In Progress
 
 ### Phase 1 — Database Schema (Flyway Migrations)
-- [ ] V1__create_users_roles.sql
-- [ ] V2__create_facebook_groups.sql
-- [ ] V3__create_raw_posts.sql
-- [ ] V4__create_leads.sql
-- [ ] V5__create_notifications_audit.sql
-- [ ] V6__seed_admin_user.sql
+- [x] V1__create_users_roles.sql
+- [x] V2__create_facebook_groups.sql
+- [x] V3__create_raw_posts.sql
+- [x] V4__create_leads.sql
+- [x] V5__create_notifications_audit.sql
+- [x] V6__seed_admin_user.sql
+
+---
+
+## 🔄 In Progress
+
+### Phase 2 — Spring Boot Backend Foundation
+- [x] 2.1 — Init Spring Boot (Gradle, Java 21)
+- [x] 2.2 — application.yml (dev + prod profiles)
+- [x] 2.3 — JPA entities
+- [ ] 2.4 — JPA repositories
+- [ ] 2.5 — JWT filter chain
+- [ ] 2.6 — RBAC with @PreAuthorize
+- [ ] 2.7 — Global exception handler
+- [ ] 2.8 — Structured logging (Logback + MDC)
+- [ ] 2.9 — Swagger/OpenAPI 3
+- [ ] 2.10 — Health check endpoint
+- [ ] 2.11 — Unit tests for auth
 
 ---
 
 ## ⏳ Up Next
 
-- Phase 2 — Spring Boot Backend Foundation
 - Phase 3 — Backend REST APIs
 - Phase 4 — FastAPI AI Service
 - Phase 5 — Playwright Monitor
@@ -71,4 +87,11 @@
 - Architecture documentation with system diagram
 - API reference documentation
 
-**Starting Phase 1:** Database schema design (Flyway SQL migrations)
+**Phase 1 Completed:**
+- Designed 6 Flyway SQL migrations for Users, Roles, FB Groups, Leads, Notifications, Audit logs.
+- Seeded admin user.
+
+**Phase 2 In Progress:**
+- Scaffolded Spring Boot 4.1 project using Java 25.
+- Configured application.yml (dev/prod).
+- Mapped all 7 JPA entities (User, Role, RawPost, Lead, FacebookGroup, Notification, AuditLog, MonitoringSession) completely with enums.
