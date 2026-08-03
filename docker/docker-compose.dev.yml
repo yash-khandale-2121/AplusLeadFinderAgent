@@ -1,0 +1,46 @@
+version: "3.9"
+
+# ─── Development Override ────────────────────────────────────────────────────
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+#
+# In dev mode, ONLY infrastructure services run in Docker.
+# Backend, AI-service, Playwright, and Frontend run locally via:
+#   backend:          ./gradlew bootRun
+#   ai-service:       uvicorn main:app --reload
+#   playwright:       npm run dev
+#   frontend:         npm run dev
+
+name: aplus-lead-hunter
+
+services:
+
+  postgres:
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_PASSWORD: devpassword123
+
+  redis:
+    ports:
+      - "6379:6379"
+    command: redis-server --requirepass devredis123 --loglevel verbose
+
+  pgadmin:
+    environment:
+      PGADMIN_DEFAULT_PASSWORD: devpgadmin123
+
+  # Disable application services in dev (run locally instead)
+  backend:
+    profiles: ["disabled"]
+
+  ai-service:
+    profiles: ["disabled"]
+
+  playwright-monitor:
+    profiles: ["disabled"]
+
+  frontend:
+    profiles: ["disabled"]
+
+  nginx:
+    profiles: ["disabled"]
